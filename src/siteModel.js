@@ -5,11 +5,11 @@ export const model = {
   affiliation: "KTH Royal Institute of Technology",
   email: "yukizhuyue [at] outlook [dot] com",
   photo: "/media/profile/profile.jpg",
-  bio: `Thanks for stopping by! I am a master's student studying Interactive Media Technology (MSc) at KTH Royal Institute of Technology, with a focus on critical and creative computing. Through a sociotechnical lens, I speculate, design and develop for alternative human-technology relationships. 
+  bio: `Hej och trevligt att träffas! I am a master's student studying Interactive Media Technology (MSc) at KTH Royal Institute of Technology, with a focus on critical and creative computing. Through a sociotechnical lens, I speculate, design and develop for alternative human-technology relationships. 
 
 Previously during my undergraduate study in Industrial Design (BEng) at China Academy of Art, I have gained valuable research experience at POEL Lab, Politecnico di Torino and MiLab, Tsinghua University. Before those, I went for exchange study at Willem de Kooning Academie with a focus on Transformation Design (BA). Know [more](https://www.linkedin.com/in/yue-zhu-35b170291/) about me or view my full [cv](https://drive.google.com/file/d/1qfp0cRNJ__H4Rj9sVOis4C9qNOafOxUL/view?usp=sharing).
 
-My name Yue 越 pronounces as 'Yoo-eh', which means 'quickly getting over'. Besides, I also enjoy my friends calling me 'Yuki' as an alternative. To confront occasionally increased anxiety, I started to write down some [thoughts and reflection](/blog).`,
+My name Yue 越 pronounces as 'Yoo-eh', and also called as 'Yukie' as an alternative. To confront occasionally increased anxiety, I started to write down some [thoughts and reflection](/blog).`,
   researchBio: `My current research exploration sits at the intersection of human-computer interaction and critical media studies. Through a sociotechnical lens, I examine how generative AI is imagined, designed and lived with, and I build speculative and creative systems that explore alternative human-technology relationships. Starting at an art academy before KTH gave me the freedom to think beyond conventional technical discourses and to practice mindfully at the intersection of technology and society, which largely defines where my positionality of design and research comes from.`,
   links: {
     github:  "https://github.com/yukistillalive",
