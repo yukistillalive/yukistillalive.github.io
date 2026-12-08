@@ -1,31 +1,15 @@
-import Markdown from "react-markdown";
-import { Link } from "react-router-dom";
+import { AboutView } from "./aboutView.jsx";
+import { ProjectsView } from "./projectsView.jsx";
 
-export function HomeView({ model }) {
-  const { name, bio, photo } = model;
-
+export function HomeView({ name, bio, photo, projects, news }) {
   return (
-    <div>
-      <div className="about-grid">
-        <div className="about-photo">
-          {photo
-            ? <img src={photo} alt={name} />
-            : <span className="about-photo-placeholder">photo</span>
-          }
-        </div>
-        <div className="about-body">
-          <Markdown
-            components={{
-              a: ({ href, children }) =>
-                href?.startsWith("/") && !/\.\w+$/.test(href)
-                  ? <Link className="bio-blog-link" to={href}>{children}</Link>
-                  : <a className="bio-blog-link" href={href} target="_blank" rel="noreferrer">{children}</a>
-            }}
-          >
-            {bio}
-          </Markdown>
-        </div>
-      </div>
-    </div>
+    <>
+      <section id="about" className="site-section">
+        <AboutView name={name} bio={bio} photo={photo} />
+      </section>
+      <section id="projects" className="site-section">
+        <ProjectsView projects={projects} news={news} />
+      </section>
+    </>
   );
 }
