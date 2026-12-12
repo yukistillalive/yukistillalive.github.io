@@ -47,6 +47,16 @@ My name Yue 越 pronounces as 'Yoo-eh', and also called as 'Yukie' as an alterna
   // Projects
   projects: [
     {
+      id: 10,
+      slug: "ask-the-golem",
+      title: "Ask The Golem",
+      description: "How does a mythological metaphor affect what people disclose to an emotional support robot?",
+      link: null,
+      thumb: "/media/projects/10_golem/cover.jpg",
+      label: "A user study on how mythological metaphor affects self-disclosure to emotional support robots.",
+      tags: ["HRI", "Mythological Metaphor", "Evaluating the Alternatives"],
+    },
+    {
       id: 8,
       slug: "asking-pianoautomata",
       title: "Asking PianoAutomata",
@@ -88,17 +98,17 @@ My name Yue 越 pronounces as 'Yoo-eh', and also called as 'Yukie' as an alterna
       label: "A web app for making collages together with friends on a shared canvas.",
       tags: ["Full-stack Dev", "Creativity Support"],
     },
-    // {
-    //   id: 6,
-    //   slug: "feminist-critique-to-cst",
-    //   title: "Creative Infrastructure as Ideology",
-    //   description: "A work-in-progress essay draft",
-    //   link: null,
-    //   thumb: "/media/projects/06_feminist/cover.png",
-    //   // pdf: "/media/projects/06_feminist/feminist critique to cst.pdf",
-    //   label: "A Feminist Critique of Designing Creativity Support Tools In The Age of Generative AI",
-    //   tags: ["Gender and Technology", "Creativity Support", "Generative AI"],
-    // },
+    {
+      id: 6,
+      slug: "feminist-critique-to-cst",
+      title: "Creative Infrastructure as Ideology",
+      description: "A work-in-progress essay draft",
+      link: null,
+      thumb: "/media/projects/06_feminist/cover.png",
+      // pdf: "/media/projects/06_feminist/feminist critique to cst.pdf",
+      label: "A Feminist Critique of Designing Creativity Support Tools In The Age of Generative AI",
+      tags: ["Gender and Technology", "Creativity Support", "Generative AI"],
+    },
     
     {
       id: 5,
