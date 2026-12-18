@@ -9,7 +9,16 @@ export function DetailView({ project, content, loading, error, onBack }) {
 
       <div className="detail-header">
         {project.thumb && (
-          <img className="detail-cover" src={project.thumb} alt={project.title} />
+          <figure className="detail-cover-wrap">
+            <img className="detail-cover" src={project.thumb} alt={project.title} />
+            {project.credit && (
+              <figcaption className="detail-credit">
+                {project.creditLink
+                  ? <a href={project.creditLink} target="_blank" rel="noreferrer">{project.credit}</a>
+                  : project.credit}
+              </figcaption>
+            )}
+          </figure>
         )}
         <div className="detail-meta">
           <h1 className="detail-title">{project.title}</h1>

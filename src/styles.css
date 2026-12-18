@@ -49,7 +49,7 @@
 
   /* layout */
   --sidebar:   250px;
-  --photo:     clamp(200px, 28vw, 380px);
+  --photo:     clamp(200px, 28vw, 300px);
   --col-date:  80px;
   --col-year:  46px;
 }
@@ -497,6 +497,9 @@ a { color: inherit; text-decoration: none; }
   transition: filter 0.3s;
 }
 .detail-cover:hover { filter: grayscale(0%); }
+.detail-cover-wrap { margin: 0; }
+.detail-credit { margin-top: 0.4rem; font-size: 0.7rem; line-height: 1.4; color: var(--subtle); }
+.detail-credit a { text-decoration: underline; }
 
 .detail-title {
   font-size: 1.2rem;
