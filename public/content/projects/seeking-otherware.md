@@ -1,4 +1,20 @@
-# DM2630 Interaction Critique
+![Design portfolio, page 1](../media/projects/11_otherware/portfolio-1.png)
+
+![Design portfolio, page 2](../media/projects/11_otherware/portfolio-2.png)
+
+![Design portfolio, page 3](../media/projects/11_otherware/portfolio-3.png)
+
+![Design portfolio, page 4](../media/projects/11_otherware/portfolio-4.png)
+
+![Design portfolio, page 5](../media/projects/11_otherware/portfolio-5.png)
+
+![Design portfolio, page 6](../media/projects/11_otherware/portfolio-6.png)
+
+![Design portfolio, page 7](../media/projects/11_otherware/portfolio-7.png)
+
+# Seeking Otherware of Conversational AI System from Historical Evidence
+
+An interaction critique of Gemini through historical practices of seeking answers, from oracles to divination.
 
 *"I think I've got some problems. With my current relationship with a friend [...] But don't know how to deal with it."*
 

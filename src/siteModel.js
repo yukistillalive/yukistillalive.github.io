@@ -9,7 +9,7 @@ export const model = {
 
 Previously during my undergraduate study in Industrial Design (BEng) at China Academy of Art, I have gained valuable research experience at POEL Lab, Politecnico di Torino and MiLab, Tsinghua University. Before those, I went for exchange study at Willem de Kooning Academie with a focus on Transformation Design (BA). Know [more](https://www.linkedin.com/in/yue-zhu-35b170291/) about me or view my full [cv](https://drive.google.com/file/d/1qfp0cRNJ__H4Rj9sVOis4C9qNOafOxUL/view?usp=sharing).
 
-My name Yue 越 pronounces as 'Yoo-eh', and also called as 'Yukie' as an alternative. To confront occasionally increased anxiety, I started to write down some [thoughts and reflection](/blog). In my spare time, I study Swedish, boulder, play piano, being an active member of META international of CS & Media chapter, and recently enjoy reading myth.`,
+My name Yue 越 pronounces as 'Yoo-eh', and also called as 'Yukie'. To confront occasionally increased anxiety, I started to write down some [thoughts and reflection](/blog). In my spare time, I study Swedish, boulder, play piano, being an active member of META international of CS & Media chapter, and recently enjoy reading myth.`,
   researchBio: `My current research exploration sits at the intersection of human-computer interaction and critical media studies. Through a sociotechnical lens, I examine how generative AI is imagined, designed and lived with, and I build speculative and creative systems that explore alternative human-technology relationships. Starting at an art academy before KTH gave me the freedom to think beyond conventional technical discourses and to practice mindfully at the intersection of technology and society, which largely defines where my positionality of design and research comes from.`,
   links: {
     github:  "https://github.com/yukistillalive",
@@ -49,13 +49,13 @@ My name Yue 越 pronounces as 'Yoo-eh', and also called as 'Yukie' as an alterna
     {
       id: 11,
       slug: "seeking-otherware",
-      title: "Seeking Otherware of Conversational AI System from Historical Evidence",
-      description: "An interaction critique of Gemini through historical practices of seeking answers, from oracles to divination.",
+      title: "Imagining Conversational AI Otherwise",
+      description: "A history-grounded and collective inquiry into ways of seeking answers",
       link: null,
       thumb: "/media/projects/11_otherware/cover.png",
-      credit: "Cover: Golem and Rabbi Löw, Mikoláš Aleš, 1899 (via Wikipedia)",
-      creditLink: "https://sv.wikipedia.org/wiki/Golem",
-      label: "An interaction critique of Gemini through historical practices of seeking answers, from oracles to divination.",
+      // credit: "Cover: Golem and Rabbi Löw, Mikoláš Aleš, 1899 (via Wikipedia)",
+      // creditLink: "https://sv.wikipedia.org/wiki/Golem",
+      label: "A critique and design portfolio that draws on historical ways of seeking answers to rethink conversational AI, annotates my own works through them, and opens the inquiry to others through a digital archive.",
       tags: ["Interaction Critique", "Otherware", "Conversational AI"],
     },
     {

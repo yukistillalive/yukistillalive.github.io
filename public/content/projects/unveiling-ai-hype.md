@@ -11,7 +11,4 @@ AI is increasingly promoted and subsequently embraced across various industries,
 
 ## Publication
 
-Yue Zhu, Yuan Yao, and Maria Luce Lupetti. 2026. Unveiling Hype Patterns
-in AI Advertising. In ACM International Conference on Interactive Media
-Experiences (IMX ’26), June 09–11, 2026, Athlone, Ireland. ACM, New York,
-NY, USA, 25 pages. (To Appear)
+Yue Zhu, Yuan Yao, and Maria Luce Lupetti. 2026. Unveiling Hype Patterns in AI Advertising. In Proceedings of the 2026 ACM International Conference on Interactive Media Experiences (IMX '26). Association for Computing Machinery, New York, NY, USA, 153–177. https://doi.org/10.1145/3788851.3805004
